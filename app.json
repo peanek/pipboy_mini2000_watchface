@@ -1,0 +1,89 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1135337,
+    "appName": "PipBoy Mini-2000",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "ppeczkowski.pl",
+    "description": "Pip-Boy Mini-2000 Watchface"
+  },
+  "permissions": [
+    "data:user.hd.step",
+    "data:user.hd.heart_rate",
+    "data:user.hd.stress",
+    "data:user.hd.sleep",
+    "data:user.hd.pai",
+    "data:user.hd.fat_burning",
+    "data:user.hd.calorie",
+    "data:user.hd.weather"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.0.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "480x480-amazfit-t-rex-3-pro-48-mm": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "Matterhorn",
+          "deviceSource": 8716544
+        },
+        {
+          "name": "MatterhornWN",
+          "deviceSource": 8716545
+        },
+        {
+          "name": "MatterhornW",
+          "deviceSource": 8716547
+        },
+        {
+          "name": "Rocky",
+          "deviceSource": 10551552
+        },
+        {
+          "name": "RockyWN",
+          "deviceSource": 10551553
+        },
+        {
+          "name": "RockyW",
+          "deviceSource": 10551555
+        },
+        {
+          "name": "Balance2",
+          "deviceSource": 9568512
+        },
+        {
+          "name": "Balance2W",
+          "deviceSource": 9568513
+        },
+        {
+          "name": "Balance2WN",
+          "deviceSource": 9568515
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "PipBoy Mini-2000"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
